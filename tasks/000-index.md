@@ -140,6 +140,7 @@ Historico de governanca do scaffold: `tasks/archive/scaffold/`
 
 ### Mobile
 
+- Task 813 - Login mobile só com a logo no topo — done (`tasks/change-requests/813-login-mobile-somente-logo.md`)
 - Task 812 - Botão falar com o suporte no login mobile — done (`tasks/change-requests/812-botao-falar-com-suporte-login-mobile.md`)
 - Task 799 - Versão do login segue a versão publicada — done (`tasks/change-requests/799-versao-login-segue-expo-config.md`)
 - Task 798 - Publicar OTA da API nova no runtime 1.0.2 — done (`tasks/change-requests/798-ota-api-evolente-runtime-1-0-2.md`)
