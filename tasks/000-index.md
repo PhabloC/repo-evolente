@@ -138,6 +138,7 @@ Historico de governanca do scaffold: `tasks/archive/scaffold/`
 
 ### Mobile
 
+- Task 812 - Mobile iOS: trial interno e StoreKit somente pós-expiração — in_progress (`tasks/change-requests/812-mobile-trial-interno-e-storekit-pos-expiracao.md`)
 - Task 810 - Mobile gate pós-trial e mensagem de fim do teste — done (`tasks/change-requests/810-mobile-gate-trial-expirado-checkout.md`)
 - Task 799 - Versão do login segue a versão publicada — done (`tasks/change-requests/799-versao-login-segue-expo-config.md`)
 - Task 798 - Publicar OTA da API nova no runtime 1.0.2 — done (`tasks/change-requests/798-ota-api-evolente-runtime-1-0-2.md`)
