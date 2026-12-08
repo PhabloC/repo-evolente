@@ -22,7 +22,12 @@ Oferecer 7 dias de teste ao responsável sem coletar dados de pagamento no iníc
 
 - Trial para profissional
 - Mudança de preços
-- Trial Apple IAP (permanece o fluxo da loja)
+
+## Regra mobile iOS
+
+- O trial de 7 dias é o mesmo trial interno da API; o botão inicial não abre StoreKit.
+- Após a expiração, o próximo login abre o gate de assinatura.
+- StoreKit só é acionado pelo botão "Assinar plano".
 
 ## Perfil do projeto
 
@@ -45,6 +50,7 @@ Oferecer 7 dias de teste ao responsável sem coletar dados de pagamento no iníc
 - Task 809 — admin badge + gate web
 - Task 810 — gate mobile / mensagens de trial expirado
 - Task 811 — início do trial no botão da tela de checkout
+- Task 812 — trial interno no iOS e StoreKit somente pós-expiração
 
 ## Contexto mínimo
 
