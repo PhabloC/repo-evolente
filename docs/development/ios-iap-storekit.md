@@ -47,6 +47,7 @@ Checklist:
 4. [x] Texto de assinatura (PT-BR)
 5. [ ] Conta Sandbox para testes
 6. [x] Shared Secret → `APPLE_IAP_*` no `.env` do **backend** (não no mobile)
+7. [ ] Introductory Offer: Free Trial de **7 dias** no produto responsável (perfil Família)
 
 Sem produtos criados no Connect, a compra no app falha mesmo com código pronto.
 

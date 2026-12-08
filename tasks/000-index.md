@@ -87,6 +87,7 @@
 - `tasks/slices/070-iap-storekit-ios.md` - Slice 070: IAP StoreKit no iOS — **in_progress**
 - `tasks/slices/071-diretorio-profissionais-perfil-mobile.md` - Slice 071: diretório de profissionais no perfil mobile — **done**
 - `tasks/slices/072-gestao-operacional-usuarios-master.md` - Slice 072: exclusão, edição e master atuando como profissional no master web — **done**
+- `tasks/slices/073-trial-interno-responsavel-sem-pagamento.md` - Slice 073: trial interno do responsável sem pagamento — **done**
 
 Historico de governanca do scaffold: `tasks/archive/scaffold/`
 
@@ -137,6 +138,7 @@ Historico de governanca do scaffold: `tasks/archive/scaffold/`
 
 ### Mobile
 
+- Task 810 - Mobile gate pós-trial e mensagem de fim do teste — done (`tasks/change-requests/810-mobile-gate-trial-expirado-checkout.md`)
 - Task 799 - Versão do login segue a versão publicada — done (`tasks/change-requests/799-versao-login-segue-expo-config.md`)
 - Task 798 - Publicar OTA da API nova no runtime 1.0.2 — done (`tasks/change-requests/798-ota-api-evolente-runtime-1-0-2.md`)
 - Task 797 - Apontar o mobile para api.evolente.com.br após teste no Chrome — done (`tasks/change-requests/797-apontar-mobile-api-evolente-apos-teste-chrome.md`)
@@ -205,6 +207,8 @@ Historico de governanca do scaffold: `tasks/archive/scaffold/`
 
 ### Backend
 
+- Task 808 - API trial interno de 7 dias do responsável sem pagamento — done (`tasks/change-requests/808-api-trial-interno-responsavel-sem-pagamento.md`)
+- Task 811 - Iniciar trial de 7 dias no botão da tela de checkout — done (`tasks/change-requests/811-iniciar-trial-no-botao-do-checkout.md`)
 - Task 806 - Aceitar envelope real do webhook Asaas sem 400 — done (`tasks/change-requests/806-aceitar-envelope-real-webhook-asaas.md`)
 - Task 800 - API para excluir, editar perfil e isentar usuário — done (`tasks/change-requests/800-api-excluir-editar-isentar-usuario-master.md`)
 - Task 792 - Remover callback da assinatura PIX Asaas — done (`tasks/change-requests/792-remover-callback-assinatura-pix-asaas.md`)
@@ -551,6 +555,9 @@ Historico de governanca do scaffold: `tasks/archive/scaffold/`
 - Task 485 - Compatibilizar quebra-cabeça legado sem `difficulty` no mobile — done (`tasks/change-requests/485-compatibilizar-quebra-cabeca-legado-sem-difficulty-mobile.md`)
 ### Front
 
+- Task 809 - UI web badge Trial 7 dias e gate pós-trial — done (`tasks/change-requests/809-ui-trial-badge-e-gate-web.md`)
+- Task 811 - Iniciar trial de 7 dias no botão da tela de checkout — done (`tasks/change-requests/811-iniciar-trial-no-botao-do-checkout.md`)
+- Task 807 - Alinhar status da conta na lista de responsáveis do admin web — done (`tasks/change-requests/807-alinhar-status-conta-lista-responsaveis-admin-web.md`)
 - Task 801 - UI para excluir, editar e isentar usuário no master web — done (`tasks/change-requests/801-ui-excluir-editar-isentar-usuario-master-web.md`)
 - Task 793 - Mover Encontrar profissionais para a sidebar web do responsável — done (`tasks/change-requests/793-mover-encontrar-profissionais-sidebar-web.md`)
 - Task 787 - Aviso quando senhas não coincidem no cadastro web — done (`tasks/change-requests/787-aviso-senhas-nao-coincidem-cadastro-web.md`)

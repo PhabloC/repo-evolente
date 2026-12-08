@@ -715,6 +715,30 @@ paths:
           $ref: "#/components/responses/Unauthorized"
         "403":
           $ref: "#/components/responses/Forbidden"
+  /subscriptions/trial:
+    post:
+      tags: [Subscriptions]
+      operationId: startGuardianTrial
+      summary: Iniciar o período de teste de 7 dias do responsável
+      description: |
+        Não cobra e não cria checkout Asaas. A contagem de 7 dias começa
+        neste clique. Disponível só para responsável sem assinatura e sem
+        trial já usado. Cartão e PIX entram depois que o teste acabar.
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Trial iniciado e acesso liberado
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SubscriptionStatusResponse"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "403":
+          $ref: "#/components/responses/Forbidden"
   /subscriptions/checkout:
     post:
       tags: [Subscriptions]
@@ -3668,6 +3692,10 @@ components:
         - subscriptionRequired
         - subscription
         - plans
+        - inTrial
+        - trialExpired
+        - trialAvailable
+        - trialEndsAt
       properties:
         accessGranted:
           type: boolean
@@ -3678,6 +3706,21 @@ components:
           oneOf:
             - $ref: "#/components/schemas/Subscription"
             - type: "null"
+        inTrial:
+          type: boolean
+          description: Trial interno de 7 dias do responsável em andamento
+        trialExpired:
+          type: boolean
+          description: Trial interno já encerrou e ainda não houve pagamento
+        trialAvailable:
+          type: boolean
+          description: true quando o responsável ainda pode iniciar o trial de 7 dias
+        trialEndsAt:
+          oneOf:
+            - type: string
+              format: date-time
+            - type: "null"
+          description: Fim previsto do trial interno, quando aplicável
         plans:
           type: array
           items:
@@ -6007,6 +6050,7 @@ components:
       required:
         - guardian
         - subscriptionActive
+        - inTrial
         - children
       properties:
         guardian:
@@ -6016,6 +6060,9 @@ components:
           description: >-
             Indica se a assinatura mais recente do responsável está com status
             `active`.
+        inTrial:
+          type: boolean
+          description: true quando o responsável está no trial interno de 7 dias
         children:
           type: array
           items:
